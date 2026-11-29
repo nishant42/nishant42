@@ -1,11 +1,11 @@
-<!-- ════════════════════════════════════════════════════════════════
-     Profile README — nishant42
+<!-- =============================================================
+     Profile README - nishant42
      Accent: #00B8D4 / #58A6FF / #8B5CF6   Surface: #0D1117
      Keep every badge and card on this palette. One accent = designed.
-     ════════════════════════════════════════════════════════════════ -->
+     ============================================================= -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/nishant42/nishant42/main/assets/banner.svg" alt="Nishant Kumar — Backend Engineer, Cloud Infrastructure, AI Systems" width="100%"/>
+  <img src="https://raw.githubusercontent.com/nishant42/nishant42/main/assets/banner.svg" alt="Nishant Kumar - Backend Engineer, Cloud Infrastructure, AI Systems" width="100%"/>
 </p>
 
 <p align="center">
@@ -21,16 +21,16 @@
 
 ### Hey, I'm Nishant 👋
 
-I'm a backend engineer based in **London**, working mainly in **Java/Spring Boot** and **Python** with a heavy lean toward **cloud infrastructure**. Day to day I own an end-to-end Azure estate — CI/CD pipelines, RBAC, SOC 2 compliance — and build AI agent systems on **Azure AI Foundry** and the **Model Context Protocol**.
+I'm a backend engineer based in **London**, working mainly in **Java/Spring Boot** and **Python** with a heavy lean toward **cloud infrastructure**. Day to day I own an end-to-end Azure estate - CI/CD pipelines, RBAC, SOC 2 compliance - and build AI agent systems on **Azure AI Foundry** and the **Model Context Protocol**.
 
-I finished my **MSc in Advanced Computer Science at Queen Mary University of London with a Distinction**, and before that spent three years building microservices and security tooling at TCS. I like problems where correctness and latency both matter — the kind where you can't hand-wave either one.
+I finished my **MSc in Advanced Computer Science at Queen Mary University of London with a Distinction**, and before that spent three years building microservices and security tooling at TCS. I like problems where correctness and latency both matter - the kind where you can't hand-wave either one.
 
 <table>
 <tr>
 <td valign="top" width="33%">
 
 #### 🔭 Currently
-Owning Azure infrastructure, CI/CD and an AI agent platform — plus **[Cloudgen](https://github.com/nishant42/Cloudgen)**, an AI-native cloud auditor.
+Owning Azure infrastructure, CI/CD and an AI agent platform - plus **[Cloudgen](https://github.com/nishant42/Cloudgen)**, an AI-native cloud auditor.
 
 </td>
 <td valign="top" width="34%">
@@ -94,18 +94,18 @@ Spring Boot microservices, Azure landing zones, RAG + ReAct agents, and getting 
 
 <p align="center">
 <a href="https://github.com/nishant42/Cloudgen">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=nishant42&repo=Cloudgen&bg_color=0D1117&title_color=00B8D4&text_color=8B949E&icon_color=58A6FF&border_color=21262D" alt="Cloudgen"/></a>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=nishant42&repo=Cloudgen&bg_color=0D1117&title_color=00B8D4&text_color=8B949E&icon_color=58A6FF&border_color=21262D&v=2" alt="Cloudgen"/></a>
 <a href="https://github.com/nishant42/autonomous-e-commerce">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=nishant42&repo=autonomous-e-commerce&bg_color=0D1117&title_color=00B8D4&text_color=8B949E&icon_color=58A6FF&border_color=21262D" alt="autonomous-e-commerce"/></a>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=nishant42&repo=autonomous-e-commerce&bg_color=0D1117&title_color=00B8D4&text_color=8B949E&icon_color=58A6FF&border_color=21262D&v=2" alt="autonomous-e-commerce"/></a>
 </p>
 <p align="center">
-<a href="https://github.com/nishant42/DSA">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=nishant42&repo=DSA&bg_color=0D1117&title_color=00B8D4&text_color=8B949E&icon_color=58A6FF&border_color=21262D" alt="DSA"/></a>
-<a href="https://github.com/nishant42/movie-react">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=nishant42&repo=movie-react&bg_color=0D1117&title_color=00B8D4&text_color=8B949E&icon_color=58A6FF&border_color=21262D" alt="movie-react"/></a>
+<a href="https://github.com/nishant42/Payment-Processing-Simulator-">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=nishant42&repo=Payment-Processing-Simulator-&bg_color=0D1117&title_color=00B8D4&text_color=8B949E&icon_color=58A6FF&border_color=21262D&v=2" alt="Payment Processing Simulator"/></a>
+<a href="https://github.com/nishant42/ISD_TV">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=nishant42&repo=ISD_TV&bg_color=0D1117&title_color=00B8D4&text_color=8B949E&icon_color=58A6FF&border_color=21262D&v=2" alt="ISD TV"/></a>
 </p>
 
-> **🛰️ Cloudgen** — a self-healing, AI-native AWS infrastructure auditor. Multi-threaded resource discovery feeds a semantic RAG layer over MongoDB, and ReAct agents turn raw cloud state into plain-language findings and remediation steps.
+> **🛰️ Cloudgen** - a self-healing, AI-native AWS infrastructure auditor. Multi-threaded resource discovery feeds a semantic RAG layer over MongoDB, and ReAct agents turn raw cloud state into plain-language findings and remediation steps.
 
 ---
 
@@ -119,15 +119,6 @@ Spring Boot microservices, Azure landing zones, RAG + ReAct agents, and getting 
 <p align="center">
   <img width="80%" src="https://streak-stats.demolab.com?user=nishant42&background=0D1117&border=21262D&stroke=21262D&ring=00B8D4&fire=58A6FF&currStreakNum=E6EDF3&sideNums=8B949E&currStreakLabel=00B8D4&sideLabels=8B949E&dates=484F58" alt="Streak"/>
 </p>
-
----
-
-### ⚡ Recent Activity
-
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
-
-<sub>↑ This section rewrites itself from my GitHub event feed via a scheduled Action.</sub>
 
 ---
 
@@ -159,16 +150,14 @@ Spring Boot microservices, Azure landing zones, RAG + ReAct agents, and getting 
 
 | Piece | Mechanism |
 |---|---|
-| Header banner | Hand-written animated SVG (`assets/banner.svg`) — SMIL animation, no generator |
-| Contribution snake | `Platane/snk` Action → rendered SVGs pushed to the `output` branch, twice daily |
-| Recent activity | `jamesgeorge007/github-activity-readme` rewrites the block between HTML markers |
-| Stats & language cards | `github-readme-stats`, themed to one palette rather than a preset |
+| Header banner | Hand-written animated SVG (assets/banner.svg) - SMIL animation, no generator |
+| Contribution snake | Platane/snk Action renders SVGs to the output branch, twice daily |
+| Stats & language cards | github-readme-stats, themed to one palette rather than a preset |
 
-Everything regenerates on a schedule — no manual edits to keep it current.
+Everything regenerates on a schedule - no manual edits to keep it current.
 
 </details>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/nishant42/nishant42/main/assets/banner.svg" width="0" height="0" alt=""/>
-  <sub><i>Open to interesting backend and platform problems — reach out on LinkedIn.</i></sub>
+  <sub><i>Open to interesting backend and platform problems - reach out on LinkedIn.</i></sub>
 </p>
